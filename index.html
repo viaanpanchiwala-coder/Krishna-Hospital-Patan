@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Hospital | Advanced 3D Laparoscopy & IVF Excellence</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8fcff;
+color:#222;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+width:100%;
+background:white;
+padding:18px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+z-index:1000;
+}
+
+nav h2{
+color:#0077b6;
+font-weight:700;
+}
+
+nav a{
+text-decoration:none;
+margin-left:30px;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#0077b6;
+}
+
+/* HERO */
+.hero{
+padding-top:140px;
+padding-bottom:100px;
+background:linear-gradient(135deg,#0077b6,#00b4d8);
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:46px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+.hero p{
+margin-top:18px;
+font-size:18px;
+opacity:0.95;
+}
+
+.hero-buttons{
+margin-top:35px;
+}
+
+.btn{
+padding:14px 28px;
+margin:10px;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+transition:0.3s;
+}
+
+.btn-call{
+background:white;
+color:#0077b6;
+}
+
+.btn-call:hover{
+background:#023e8a;
+color:white;
+}
+
+.btn-whatsapp{
+background:#25D366;
+color:white;
+}
+
+.btn-whatsapp:hover{
+background:#128C7E;
+}
+
+.btn-email{
+background:#ffdd57;
+color:#333;
+}
+
+.btn-email:hover{
+background:#f4c430;
+}
+
+/* IMAGES */
+.images{
+display:flex;
+justify-content:center;
+gap:60px;
+padding:80px 20px;
+flex-wrap:wrap;
+}
+
+.images img{
+width:320px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+transition:0.4s;
+}
+
+.images img:hover{
+transform:scale(1.05);
+}
+
+/* SECTION */
+section{
+padding:90px 60px;
+}
+
+section h2{
+text-align:center;
+color:#0077b6;
+font-size:34px;
+margin-bottom:40px;
+}
+
+.content{
+max-width:1100px;
+margin:auto;
+line-height:2;
+font-size:17px;
+color:#444;
+}
+
+/* AWARD */
+.award{
+background:linear-gradient(to right,#e6f7ff,#f0fbff);
+padding:60px;
+border-radius:25px;
+max-width:1000px;
+margin:60px auto;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* SERVICES CARDS */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* CONTACT */
+.contact{
+background:#0077b6;
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+.contact h2{
+color:white;
+}
+
+.map{
+margin-top:40px;
+border-radius:20px;
+overflow:hidden;
+}
+
+/* FLOATING BUTTONS */
+.floating{
+position:fixed;
+bottom:20px;
+right:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+z-index:999;
+}
+
+.float-btn{
+padding:14px 18px;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-weight:600;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.float-call{background:#0077b6;}
+.float-whatsapp{background:#25D366;}
+
+/* FOOTER */
+footer{
+background:#023e8a;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+nav{padding:15px 20px;}
+.hero h1{font-size:28px;}
+section{padding:60px 20px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Krishna Hospital</h2>
+<div>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#ivf">IVF</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Advanced 3D Laparoscopy & IVF Excellence</h1>
+<p>Dr. Roshni Modi | Best Gynecologist in North Gujarat</p>
+<div class="hero-buttons">
+<a href="tel:9909027545" class="btn btn-call">Call 9909027545</a>
+<a href="https://wa.me/919909027545" class="btn btn-whatsapp">WhatsApp Consultation</a>
+<a href="mailto:roshnimodi.123@gmail.com" class="btn btn-email">Email Consultation</a>
+</div>
+</div>
+
+<div class="images">
+<img src="doctor1.jpg" alt="Dr Roshni Modi">
+<img src="doctor2.jpg" alt="Dr Roshni Modi Portrait">
+</div>
+
+<section id="about">
+<h2>About Krishna Hospital</h2>
+<div class="content">
+Krishna Hospital is a leading center for 3D Laparoscopic Surgery and Advanced IVF Technology located in Patan, Gujarat. With modern infrastructure, world-class surgical precision, and compassionate patient care, we provide safe, minimally invasive, and result-oriented treatments.
+
+For the past 5 years, Dr. Roshni Modi has been recognized among the Best Gynecologists in North Gujarat and received the Best Gynecologist Award from the Health Minister of Gujarat, Dr. Rushikeshbhai Patel.
+
+Our trained medical and nursing staff ensure patient comfort, hygiene, safety, and 24/7 emergency care including high-risk pregnancy management.
+</div>
+</section>
+
+<section id="services">
+<h2>Advanced 3D Laparoscopic Services</h2>
+<div class="services">
+<div class="card">Radical Hysterectomy (Lap. Wertheim)</div>
+<div class="card">Total Laparoscopic Hysterectomy (TLH)</div>
+<div class="card">Sacrocolpopexy / Pectopexy</div>
+<div class="card">Endometriosis Surgery (Grade 4)</div>
+<div class="card">Fibroid Removal (Myomectomy)</div>
+<div class="card">Ovarian Cystectomy</div>
+<div class="card">Tuboplasty & Fertility Preserving Surgery</div>
+<div class="card">Stress Urinary Incontinence (TOT/Burch)</div>
+<div class="card">Fistula & Emergency High-Risk Procedures</div>
+</div>
+</section>
+
+<section id="ivf">
+<h2>IVF & Fertility Excellence</h2>
+<div class="content">
+We provide advanced fertility treatments including IUI, IVF, ICSI, and Test Tube Baby procedures using modern reproductive technology. Our approach combines science, compassion, and ethical medical practice to help families experience the joy of parenthood.
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Visit Krishna Hospital</h2>
+<p>Nr. Kohinoor Cinema, Railway Station Road, Patan – 384265</p>
+<p>Phone: 9909027545 | Email: roshnimodi.123@gmail.com</p>
+
+<div class="map">
+<iframe 
+src="https://maps.google.com/maps?q=Krishna%20Hospital%20Patan&t=&z=15&ie=UTF8&iwloc=&output=embed"
+width="100%" height="350" style="border:0;">
+</iframe>
+</div>
+</section>
+
+<div class="floating">
+<a href="tel:9909027545" class="float-btn float-call">Call</a>
+<a href="https://wa.me/919909027545" class="float-btn float-whatsapp">WhatsApp</a>
+</div>
+
+<footer>
+Krishna Hospital – Leading Success in 3D Laparoscopy & IVF Care
+</footer>
+
+</body>
+</html>
